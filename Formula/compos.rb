@@ -5,26 +5,26 @@
 class Compos < Formula
   desc "Emacs-style editor on the BEAM, scripted in Scheme"
   homepage "https://github.com/svs/compos"
-  version "0.9.37"
+  version "0.9.40"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
       url "https://github.com/svs/compos/releases/download/v#{version}/compos-#{version}-macos_arm"
-      sha256 "a06c937be638791392b392c12c447b8f764644b07075ba6ef5610c3a5a28ea59"
+      sha256 "61d37b7061dd41e2bdb7465609b9514f783d2befad3d52706a36bf3c9915d2bc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/svs/compos/releases/download/v#{version}/compos-#{version}-linux"
-      sha256 "f75b1029a09a1f93fc070174db819ccd641b5fdfab50bce0f10b13ead7b13819"
+      sha256 "064596a8d3057fee39f0b1daacf0be12eabf7c28572ecc15f0c14066aaa24d26"
     end
 
     on_arm do
       url "https://github.com/svs/compos/releases/download/v#{version}/compos-#{version}-linux_arm"
-      sha256 "bc86a3b2f3c6f3da85f541d71f559e4cf939ba35dcceb4b95ab0872eceaa791e"
+      sha256 "9e5f5ade86bd800a3973844c5889818c8f1f3b186b477a762da29450eeb935c4"
     end
   end
 
